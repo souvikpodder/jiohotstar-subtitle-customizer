@@ -1,0 +1,137 @@
+{
+  "app_name": {
+    "message": "JioHotstar Subtitle Customizer"
+  },
+  "app_desc": {
+    "message": "Customize subtitles and playback overlays for JioHotstar and Hotstar."
+  },
+  "popup_subtitle_title": {
+    "message": "Subtitle Appearance"
+  },
+  "popup_font_option_title": {
+    "message": "Font"
+  },
+  "popup_font_text_default": {
+    "message": "Default"
+  },
+  "popup_font_text_thai": {
+    "message": "Thai"
+  },
+  "popup_font_text_english": {
+    "message": "English"
+  },
+  "popup_font_text_chinese": {
+    "message": "Chinese"
+  },
+  "popup_font_size_option_title": {
+    "message": "Font Size"
+  },
+  "popup_font_size_normal_text": {
+    "message": "Normal"
+  },
+  "popup_font_size_large_text": {
+    "message": "Large"
+  },
+  "popup_font_size_huge_text": {
+    "message": "Huge"
+  },
+  "popup_edge_style_option_title": {
+    "message": "Edge Style"
+  },
+  "popup_edge_none_text": {
+    "message": "None"
+  },
+  "popup_edge_outline_text": {
+    "message": "Outline"
+  },
+  "popup_edge_drop_shadow_text": {
+    "message": "Drop Shadow"
+  },
+  "popup_additional_setting_title": {
+    "message": "Additional Setting"
+  },
+  "popup_no_watermark_text": {
+    "message": "No Watermark"
+  },
+  "popup_no_watermark_detail": {
+    "message": "Hide the JioHotstar/Hotstar watermark in fullscreen mode"
+  },
+  "popup_refresh_text": {
+    "message": "Refresh the page to see the final result"
+  },
+  "popup_credit_left": {
+    "message": "Made with ❤️"
+  },
+  "popup_credit_right": {
+    "message": "by iamPrompt"
+  },
+  "popup_only_working_domain": {
+    "message": "This extension only works on domain"
+  },
+  "popup_hotstar_cta": {
+    "message": "Go to hotstar.com"
+  },
+  "popup_font_position_option_title": {
+    "message": "Position (From Bottom)"
+  },
+  "popup_subtitle_bg_opacity_title": {
+    "message": "Background Opacity"
+  },
+  "support_me": {
+    "message": "Support Me"
+  },
+  "settings_title": {
+    "message": "JioHotstar Subtitle Customizer Settings"
+  },
+  "settings_fonts_title": {
+    "message": "Font Settings"
+  },
+  "settings_fonts_description": {
+    "message": "Change the font of the subtitle"
+  },
+  "settings_fonts_font_family": {
+    "message": "Family"
+  },
+  "settings_fonts_font_weight": {
+    "message": "Weight"
+  },
+  "settings_fonts_font_size": {
+    "message": "Size"
+  },
+  "settings_fonts_font_color": {
+    "message": "Color"
+  },
+  "settings_appearances_title": {
+    "message": "Appearance Settings"
+  },
+  "settings_appearances_description": {
+    "message": "Change the appearance of the subtitle"
+  },
+  "settings_appearances_background_opacity": {
+    "message": "BG Opacity"
+  },
+  "settings_appearances_background_color": {
+    "message": "BG Color"
+  },
+  "settings_appearances_position": {
+    "message": "Position"
+  },
+  "settings_appearances_edge_styles": {
+    "message": "Edge Styles"
+  },
+  "settings_dual_subtitles_title": {
+    "message": "Dual Subtitles Settings"
+  },
+  "settings_dual_subtitles_description": {
+    "message": "Display multiple subtitles at the same time"
+  },
+  "settings_dual_subtitles_enable": {
+    "message": "Enable"
+  },
+  "settings_dual_subtitles_first_lang": {
+    "message": "Primary Language"
+  },
+  "settings_dual_subtitles_second_lang": {
+    "message": "Secondary Language"
+  }
+}

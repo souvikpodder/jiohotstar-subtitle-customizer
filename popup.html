@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JioHotstar Subtitle Customizer Options</title>
+    <link rel="stylesheet" href="popup.css" />
+    <script src="popup.js" defer></script>
+  </head>
+  <body>
+    <main class="popup-shell">
+      <header class="popup-header">
+        <img src="assets/icons/jiohotstar_subtitle_customizer32.png" alt="" />
+        <div>
+          <h1>JioHotstar Subtitle Customizer</h1>
+          <p>Subtitle settings</p>
+        </div>
+      </header>
+
+      <section class="panel">
+        <label class="field">
+          <span>Font</span>
+          <select id="fontFamily"></select>
+        </label>
+
+        <label class="field">
+          <span>Weight</span>
+          <select id="fontWeight"></select>
+        </label>
+
+        <div class="field">
+          <span>Text color</span>
+          <div id="fontColors" class="swatches"></div>
+        </div>
+
+        <label class="field range-field">
+          <span>Size <output id="fontSizeValue">+0px</output></span>
+          <input id="fontSize" type="range" min="0" max="100" step="1" />
+        </label>
+
+        <label class="field range-field">
+          <span>Vertical position <output id="fontPositionValue">0%</output></span>
+          <input id="fontPosition" type="range" min="-10" max="10" step="0.5" />
+        </label>
+      </section>
+
+      <section class="panel">
+        <label class="check-field">
+          <input id="subtitleBgEnabled" type="checkbox" />
+          <span>Subtitle background</span>
+        </label>
+
+        <div class="field">
+          <span>Background color</span>
+          <div id="subtitleBackgroundColors" class="swatches"></div>
+        </div>
+
+        <label class="field range-field">
+          <span>Background opacity <output id="subtitleBgOpacityValue">0%</output></span>
+          <input id="subtitleBgOpacity" type="range" min="0" max="1" step="0.05" />
+        </label>
+      </section>
+
+      <section class="panel">
+        <label class="field">
+          <span>Edge style</span>
+          <select id="edgeStyle">
+            <option value="none">None</option>
+            <option value="outline">Outline</option>
+            <option value="dropShadow">Drop shadow</option>
+          </select>
+        </label>
+
+        <div id="edgeColorSection" class="field">
+          <span>Edge color</span>
+          <div id="edgeColors" class="swatches"></div>
+        </div>
+
+        <label class="check-field">
+          <input id="noWatermark" type="checkbox" />
+          <span>Hide watermark</span>
+        </label>
+      </section>
+
+      <button id="resetOptions" class="reset-button" type="button">Reset</button>
+    </main>
+  </body>
+</html>
+
+
