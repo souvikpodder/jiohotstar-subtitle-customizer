@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "__MSG_app_name__",
   "description": "__MSG_app_desc__",
-  "author": "Supakarn Laorattanakul",
+  "author": "Souvik Podder",
   "default_locale": "en",
   "icons": {
     "32": "assets/icons/jiohotstar_subtitle_customizer32.png",
